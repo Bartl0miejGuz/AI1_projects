@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>My To Do</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside id="sidebar">
+    <h2>Moje listy</h2>
+    <input type="text" id="searchInput" placeholder="Szukaj zadań...">
+
+    <ul id="lists"></ul>
+    <div class="new-list">
+      <input type="text" id="newListName" placeholder="Nowa lista...">
+      <button id="addListBtn">+</button>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <h1 id="currentListTitle">Wszystkie</h1>
+    </header>
+
+    <section id="taskSection">
+      <ul id="taskList"></ul>
+
+      <div id="addTaskSection">
+        <input type="text" id="taskText" placeholder="Nowe zadanie...">
+        <input type="datetime-local" id="taskDate">
+        <button id="addTaskBtn">Dodaj</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

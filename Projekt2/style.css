@@ -1,0 +1,159 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(180deg, #9eb8ff 0%, #bfcfff 100%);
+}
+
+aside {
+  width: 260px;
+  background: #f5f6fa;
+  border-right: 1px solid #e2e5ec;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+aside h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+#searchInput {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 8px;
+  margin-bottom: 10px;
+}
+
+#lists {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+#lists li {
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#lists li.active {
+  background: #e2e8ff;
+  font-weight: 600;
+}
+
+.new-list {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.new-list input {
+  flex: 1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 6px;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(4px);
+}
+
+header {
+  padding: 16px 24px;
+  border-bottom: 1px solid #dcdde2;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+#taskSection {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#taskList li {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-info small {
+  color: #888;
+  font-size: 12px;
+}
+
+#taskList li.done .task-info span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+#taskList li .star {
+  cursor: pointer;
+  font-size: 18px;
+  color: #aaa;
+  transition: color .2s;
+}
+
+#taskList li .star.active {
+  color: gold;
+}
+
+#addTaskSection {
+  display: grid;
+  grid-template-columns: 1fr 200px 100px;
+  gap: 8px;
+}
+
+#addTaskSection input,
+#addTaskSection button {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+#addTaskBtn {
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  cursor: pointer;
+}
